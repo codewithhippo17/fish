@@ -123,6 +123,9 @@ function nano
     end
 end
 
+#  * `vim` to open `nvim` (Neovim)
+alias vim='nvim'
+
 function run --description "Make file executable, then run it"
     chmod +x "$argv"
     eval "./$argv"

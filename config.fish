@@ -33,7 +33,7 @@ function __notify_on_long_cmd --on-event fish_postexec
         set -l seconds (math "$duration / 1000")
         set -l cmd (string join ' ' $argv)
         notify-send -t 5000 \
-            -a "Kitty" \
+            -a Kitty \
             -i terminal \
             -h "string:sound-name:message-new-instant" \
             "✅ Command finished" \
@@ -69,3 +69,5 @@ function pai
 end
 # end PAI shell setup
 direnv hook fish | source
+
+starship init fish | source
